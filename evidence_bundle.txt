@@ -1,0 +1,562 @@
+===== FILE LIST =====
+./ mc_phase4_corrected.py
+./__pycache__/schema.cpython-314.pyc
+./_asym_trial.sp
+./_cap_lookup.sp
+./_cold_trial.sp
+./_compound_trial.sp
+./_compound2_trial.sp
+./_countermeasure_lookup.sp
+./_dvth_lookup.sp
+./_dvth_search.sp
+./_forge_lookup.sp
+./_mc_trial.sp
+./_recovery_lookup.sp
+./_recovery2_lookup.sp
+./_sens_trial.sp
+./_temp_check.sp
+./_vdd_check.sp
+./.DS_Store
+./.git/COMMIT_EDITMSG
+./.git/config
+./.git/description
+./.git/FETCH_HEAD
+./.git/HEAD
+./.git/index
+./.git/ORIG_HEAD
+./.git/packed-refs
+./.gitignore
+./45nm_HP_nmos_aged.pm
+./45nm_HP_nmos_ref_param.pm
+./45nm_HP_nmos_target_param.pm
+./analyze_cold_temperature.py
+./analyze_k_averaging.py
+./analyze_phase4_corrected.py
+./analyze_phase4_nested.py
+./analyze_phase5_auth_tradeoff.py
+./analyze_phase5_ber.py
+./analyze_phase5_shelf_life_population.py
+./analyze_phase5_shelf_life.py
+./analyze_phase5_uniqueness.py
+./analyze_phase8_adaptive_forgery.py
+./analyze_phase8_asymmetric_Msweep.py
+./analyze_phase8_asymmetric.py
+./analyze_phase8_countermeasure.py
+./analyze_phase8_modeling_attack.py
+./analyze_phase8_nbti_recovery_duration.py
+./analyze_phase8_nbti_recovery.py
+./analyze_phase8_ratelimit_combined.py
+./analyze_phase8_sensitivity_sweep.py
+./bootstrap_all_core_metrics.py
+./build_unified_dataset.py
+./check_temp_dependence.py
+./check_voltage_dependence.py
+./compare_categories.py
+./discriminability.py
+./docker/.dockerignore
+./docker/docker-compose.yml
+./docker/Dockerfile
+./docker/README.md
+./evidence_bundle.txt
+./mc_compound_variation_v2.py
+./mc_compound_variation.py
+./mc_mismatch_pelgrom_1600nm.npz
+./mc_mismatch_pelgrom_200nm.npz
+./mc_mismatch_pelgrom_3200nm.npz
+./mc_mismatch_pelgrom_400nm.npz
+./mc_mismatch_pelgrom_6400nm.npz
+./mc_mismatch_pelgrom_800nm.npz
+./mc_mismatch_pelgrom_minsize.npz
+./mc_mismatch_results_4xarea.npz
+./mc_mismatch_results_4xwidth.npz
+./mc_mismatch_results_light.npz
+./mc_mismatch_results_moderate.npz
+./mc_mismatch_results.npz
+./mc_mismatch_wsweep.py
+./mc_mismatch.py
+./mc_phase4_nested.py
+./mc_phase5_256bit.py
+./mc_phase5_tattoo.py
+./mc_phase5_temp_ber_FIXED.py
+./mc_phase5_temp_ber.py
+./mc_phase6_voltage_ber.py
+./mc_phase7_multichip.py
+./mc_phase8_correlated_mismatch.py
+./mc.py
+./phase_compound_variation_v2.npz
+./phase_compound_variation.npz
+./phase4_corrected_dataset_w3200.npz
+./phase4_corrected_dataset.npz
+./phase4_corrected_results_w3200.npz
+./phase4_corrected_results.npz
+./phase4_nested_K4_w3200.npz
+./phase5_256bit_readback.npz
+./phase5_tattoo_uniqueness_K4_w3200.npz
+./phase5_temp_ber_test_FIXED.npz
+./phase5_temp_ber_test.npz
+./phase6_voltage_ber_test.npz
+./phase7_multichip_tattoo.npz
+./phase7_shap_explainability.py
+./phase7_task_a_baselines.py
+./phase7_task_a_cv.py
+./phase7_task_a_dnn.py
+./phase7_task_b_cv.py
+./phase7_task_b_perchip_check.py
+./phase8_asymmetric_correlation.npz
+./phase8_correlated_mismatch.npz
+./python/.DS_Store
+./python/main.py
+./README.md
+./results/vtc.png
+./schema.py
+./sensitivity_meas_noise.py
+./spice_model_collections/MODELS.md
+./spice_model_collections/README.md
+./spice/sram6t.sp
+./temp_sweep_diff.sp
+./test_ptm45.sp
+./test/test.spice
+./trial_test.sp
+./unified_leakage_dataset.csv
+./unified_leakage_dataset.pkl
+./wsweep_summary.npz
+
+===== 45nm_HP_nmos_ref_param.pm =====
+.param vth0_ref = 0.46893
+.model  nmos_ref  nmos  level = 54
+
++version = 4.0             binunit = 1               paramchk= 1               mobmod  = 0             
++capmod  = 2               igcmod  = 1               igbmod  = 1               geomod  = 1             
++diomod  = 1               rdsmod  = 0               rbodymod= 1               rgatemod= 1             
++permod  = 1               acnqsmod= 0               trnqsmod= 0             
+
++tnom    = 27              toxe    = 1.25e-009       toxp    = 1e-009          toxm    = 1.25e-009     
++dtox    = 2.5e-010        epsrox  = 3.9             wint    = 5e-009          lint    = 3.75e-009     
++ll      = 0               wl      = 0               lln     = 1               wln     = 1             
++lw      = 0               ww      = 0               lwn     = 1               wwn     = 1             
++lwl     = 0               wwl     = 0               xpart   = 0               toxref  = 1.25e-009     
++xl	   = -20e-9
+
++vth0    = {vth0_ref}         k1      = 0.4             k2      = 0               k3      = 0             
++k3b     = 0               w0      = 2.5e-006        dvt0    = 1               dvt1    = 2             
++dvt2    = 0               dvt0w   = 0               dvt1w   = 0               dvt2w   = 0             
++dsub    = 0.1             minv    = 0.05            voffl   = 0               dvtp0   = 1e-010        
++dvtp1   = 0.1             lpe0    = 0               lpeb    = 0               xj      = 1.4e-008      
++ngate   = 1e+023          ndep    = 3.24e+018       nsd     = 2e+020          phin    = 0             
++cdsc    = 0               cdscb   = 0               cdscd   = 0               cit     = 0             
++voff    = -0.13           nfactor = 2.22            eta0    = 0.0055          etab    = 0             
++vfb     = -0.55           u0      = 0.054           ua      = 6e-010          ub      = 1.2e-018      
++uc      = 0               vsat    = 170000          a0      = 1               ags     = 0             
++a1      = 0               a2      = 1               b0      = 0               b1      = 0             
++keta    = 0.04            dwg     = 0               dwb     = 0               pclm    = 0.02          
++pdiblc1 = 0.001           pdiblc2 = 0.001           pdiblcb = -0.005          drout   = 0.5           
++pvag    = 1e-020          delta   = 0.01            pscbe1  = 8.14e+008       pscbe2  = 1e-007        
++fprout  = 0.2             pdits   = 0.08            pditsd  = 0.23            pditsl  = 2300000       
++rsh     = 5               rdsw    = 155             rsw     = 80              rdw     = 80            
++rdswmin = 0               rdwmin  = 0               rswmin  = 0               prwg    = 0             
++prwb    = 0               wr      = 1               alpha0  = 0.074           alpha1  = 0.005         
++beta0   = 30              agidl   = 0.0002          bgidl   = 2.1e+009        cgidl   = 0.0002        
++egidl   = 0.8             aigbacc = 0.012           bigbacc = 0.0028          cigbacc = 0.002         
++nigbacc = 1               aigbinv = 0.014           bigbinv = 0.004           cigbinv = 0.004         
++eigbinv = 1.1             nigbinv = 3               aigc    = 0.02            bigc    = 0.0025        
++cigc    = 0.002           aigsd   = 0.02            bigsd   = 0.0025          cigsd   = 0.002         
++nigc    = 1               poxedge = 1               pigcd   = 1               ntox    = 1             
++xrcrg1  = 12              xrcrg2  = 5             
+
++cgso    = 1.1e-010        cgdo    = 1.1e-010        cgbo    = 2.56e-011       cgdl    = 2.653e-010    
++cgsl    = 2.653e-010      ckappas = 0.03            ckappad = 0.03            acde    = 1             
++moin    = 15              noff    = 0.9             voffcv  = 0.02          
+
++kt1     = -0.11           kt1l    = 0               kt2     = 0.022           ute     = -1.5          
++ua1     = 4.31e-009       ub1     = 7.61e-018       uc1     = -5.6e-011       prt     = 0             
++at      = 33000         
+
++fnoimod = 1               tnoimod = 0             
+
++jss     = 0.0001          jsws    = 1e-011          jswgs   = 1e-010          njs     = 1             
++ijthsfwd= 0.01            ijthsrev= 0.001           bvs     = 10              xjbvs   = 1             
++jsd     = 0.0001          jswd    = 1e-011          jswgd   = 1e-010          njd     = 1             
++ijthdfwd= 0.01            ijthdrev= 0.001           bvd     = 10              xjbvd   = 1             
++pbs     = 1               cjs     = 0.0005          mjs     = 0.5             pbsws   = 1             
++cjsws   = 5e-010          mjsws   = 0.33            pbswgs  = 1               cjswgs  = 3e-010        
++mjswgs  = 0.33            pbd     = 1               cjd     = 0.0005          mjd     = 0.5           
++pbswd   = 1               cjswd   = 5e-010          mjswd   = 0.33            pbswgd  = 1             
++cjswgd  = 5e-010          mjswgd  = 0.33            tpb     = 0.005           tcj     = 0.001         
++tpbsw   = 0.005           tcjsw   = 0.001           tpbswg  = 0.005           tcjswg  = 0.001         
++xtis    = 3               xtid    = 3             
+
++dmcg    = 0               dmci    = 0               dmdg    = 0               dmcgt   = 0             
++dwj     = 0               xgw     = 0               xgl     = 0             
+
++rshg    = 0.4             gbmin   = 1e-010          rbpb    = 5               rbpd    = 15            
++rbps    = 15              rbdb    = 15              rbsb    = 15              ngcon   = 1             
+
+
+
+
+===== 45nm_HP_nmos_target_param.pm =====
+.param vth0_target = 0.52893
+.model  nmos_target  nmos  level = 54
+
++version = 4.0             binunit = 1               paramchk= 1               mobmod  = 0             
++capmod  = 2               igcmod  = 1               igbmod  = 1               geomod  = 1             
++diomod  = 1               rdsmod  = 0               rbodymod= 1               rgatemod= 1             
++permod  = 1               acnqsmod= 0               trnqsmod= 0             
+
++tnom    = 27              toxe    = 1.25e-009       toxp    = 1e-009          toxm    = 1.25e-009     
++dtox    = 2.5e-010        epsrox  = 3.9             wint    = 5e-009          lint    = 3.75e-009     
++ll      = 0               wl      = 0               lln     = 1               wln     = 1             
++lw      = 0               ww      = 0               lwn     = 1               wwn     = 1             
++lwl     = 0               wwl     = 0               xpart   = 0               toxref  = 1.25e-009     
++xl	   = -20e-9
+
++vth0    = {vth0_target}         k1      = 0.4             k2      = 0               k3      = 0             
++k3b     = 0               w0      = 2.5e-006        dvt0    = 1               dvt1    = 2             
++dvt2    = 0               dvt0w   = 0               dvt1w   = 0               dvt2w   = 0             
++dsub    = 0.1             minv    = 0.05            voffl   = 0               dvtp0   = 1e-010        
++dvtp1   = 0.1             lpe0    = 0               lpeb    = 0               xj      = 1.4e-008      
++ngate   = 1e+023          ndep    = 3.24e+018       nsd     = 2e+020          phin    = 0             
++cdsc    = 0               cdscb   = 0               cdscd   = 0               cit     = 0             
++voff    = -0.13           nfactor = 2.22            eta0    = 0.0055          etab    = 0             
++vfb     = -0.55           u0      = 0.054           ua      = 6e-010          ub      = 1.2e-018      
++uc      = 0               vsat    = 170000          a0      = 1               ags     = 0             
++a1      = 0               a2      = 1               b0      = 0               b1      = 0             
++keta    = 0.04            dwg     = 0               dwb     = 0               pclm    = 0.02          
++pdiblc1 = 0.001           pdiblc2 = 0.001           pdiblcb = -0.005          drout   = 0.5           
++pvag    = 1e-020          delta   = 0.01            pscbe1  = 8.14e+008       pscbe2  = 1e-007        
++fprout  = 0.2             pdits   = 0.08            pditsd  = 0.23            pditsl  = 2300000       
++rsh     = 5               rdsw    = 155             rsw     = 80              rdw     = 80            
++rdswmin = 0               rdwmin  = 0               rswmin  = 0               prwg    = 0             
++prwb    = 0               wr      = 1               alpha0  = 0.074           alpha1  = 0.005         
++beta0   = 30              agidl   = 0.0002          bgidl   = 2.1e+009        cgidl   = 0.0002        
++egidl   = 0.8             aigbacc = 0.012           bigbacc = 0.0028          cigbacc = 0.002         
++nigbacc = 1               aigbinv = 0.014           bigbinv = 0.004           cigbinv = 0.004         
++eigbinv = 1.1             nigbinv = 3               aigc    = 0.02            bigc    = 0.0025        
++cigc    = 0.002           aigsd   = 0.02            bigsd   = 0.0025          cigsd   = 0.002         
++nigc    = 1               poxedge = 1               pigcd   = 1               ntox    = 1             
++xrcrg1  = 12              xrcrg2  = 5             
+
++cgso    = 1.1e-010        cgdo    = 1.1e-010        cgbo    = 2.56e-011       cgdl    = 2.653e-010    
++cgsl    = 2.653e-010      ckappas = 0.03            ckappad = 0.03            acde    = 1             
++moin    = 15              noff    = 0.9             voffcv  = 0.02          
+
++kt1     = -0.11           kt1l    = 0               kt2     = 0.022           ute     = -1.5          
++ua1     = 4.31e-009       ub1     = 7.61e-018       uc1     = -5.6e-011       prt     = 0             
++at      = 33000         
+
++fnoimod = 1               tnoimod = 0             
+
++jss     = 0.0001          jsws    = 1e-011          jswgs   = 1e-010          njs     = 1             
++ijthsfwd= 0.01            ijthsrev= 0.001           bvs     = 10              xjbvs   = 1             
++jsd     = 0.0001          jswd    = 1e-011          jswgd   = 1e-010          njd     = 1             
++ijthdfwd= 0.01            ijthdrev= 0.001           bvd     = 10              xjbvd   = 1             
++pbs     = 1               cjs     = 0.0005          mjs     = 0.5             pbsws   = 1             
++cjsws   = 5e-010          mjsws   = 0.33            pbswgs  = 1               cjswgs  = 3e-010        
++mjswgs  = 0.33            pbd     = 1               cjd     = 0.0005          mjd     = 0.5           
++pbswd   = 1               cjswd   = 5e-010          mjswd   = 0.33            pbswgd  = 1             
++cjswgd  = 5e-010          mjswgd  = 0.33            tpb     = 0.005           tcj     = 0.001         
++tpbsw   = 0.005           tcjsw   = 0.001           tpbswg  = 0.005           tcjswg  = 0.001         
++xtis    = 3               xtid    = 3             
+
++dmcg    = 0               dmci    = 0               dmdg    = 0               dmcgt   = 0             
++dwj     = 0               xgw     = 0               xgl     = 0             
+
++rshg    = 0.4             gbmin   = 1e-010          rbpb    = 5               rbpd    = 15            
++rbps    = 15              rbdb    = 15              rbsb    = 15              ngcon   = 1             
+
+
+
+
+===== 45nm_HP_nmos_aged.pm =====
+.model  nmos_aged  nmos  level = 54
+
++version = 4.0             binunit = 1               paramchk= 1               mobmod  = 0             
++capmod  = 2               igcmod  = 1               igbmod  = 1               geomod  = 1             
++diomod  = 1               rdsmod  = 0               rbodymod= 1               rgatemod= 1             
++permod  = 1               acnqsmod= 0               trnqsmod= 0             
+
++tnom    = 27              toxe    = 1.25e-009       toxp    = 1e-009          toxm    = 1.25e-009     
++dtox    = 2.5e-010        epsrox  = 3.9             wint    = 5e-009          lint    = 3.75e-009     
++ll      = 0               wl      = 0               lln     = 1               wln     = 1             
++lw      = 0               ww      = 0               lwn     = 1               wwn     = 1             
++lwl     = 0               wwl     = 0               xpart   = 0               toxref  = 1.25e-009     
++xl	   = -20e-9
+
++vth0    = 0.52893         k1      = 0.4             k2      = 0               k3      = 0             
++k3b     = 0               w0      = 2.5e-006        dvt0    = 1               dvt1    = 2             
++dvt2    = 0               dvt0w   = 0               dvt1w   = 0               dvt2w   = 0             
++dsub    = 0.1             minv    = 0.05            voffl   = 0               dvtp0   = 1e-010        
++dvtp1   = 0.1             lpe0    = 0               lpeb    = 0               xj      = 1.4e-008      
++ngate   = 1e+023          ndep    = 3.24e+018       nsd     = 2e+020          phin    = 0             
++cdsc    = 0               cdscb   = 0               cdscd   = 0               cit     = 0             
++voff    = -0.13           nfactor = 2.22            eta0    = 0.0055          etab    = 0             
++vfb     = -0.55           u0      = 0.054           ua      = 6e-010          ub      = 1.2e-018      
++uc      = 0               vsat    = 170000          a0      = 1               ags     = 0             
++a1      = 0               a2      = 1               b0      = 0               b1      = 0             
++keta    = 0.04            dwg     = 0               dwb     = 0               pclm    = 0.02          
++pdiblc1 = 0.001           pdiblc2 = 0.001           pdiblcb = -0.005          drout   = 0.5           
++pvag    = 1e-020          delta   = 0.01            pscbe1  = 8.14e+008       pscbe2  = 1e-007        
++fprout  = 0.2             pdits   = 0.08            pditsd  = 0.23            pditsl  = 2300000       
++rsh     = 5               rdsw    = 155             rsw     = 80              rdw     = 80            
++rdswmin = 0               rdwmin  = 0               rswmin  = 0               prwg    = 0             
++prwb    = 0               wr      = 1               alpha0  = 0.074           alpha1  = 0.005         
++beta0   = 30              agidl   = 0.0002          bgidl   = 2.1e+009        cgidl   = 0.0002        
++egidl   = 0.8             aigbacc = 0.012           bigbacc = 0.0028          cigbacc = 0.002         
++nigbacc = 1               aigbinv = 0.014           bigbinv = 0.004           cigbinv = 0.004         
++eigbinv = 1.1             nigbinv = 3               aigc    = 0.02            bigc    = 0.0025        
++cigc    = 0.002           aigsd   = 0.02            bigsd   = 0.0025          cigsd   = 0.002         
++nigc    = 1               poxedge = 1               pigcd   = 1               ntox    = 1             
++xrcrg1  = 12              xrcrg2  = 5             
+
++cgso    = 1.1e-010        cgdo    = 1.1e-010        cgbo    = 2.56e-011       cgdl    = 2.653e-010    
++cgsl    = 2.653e-010      ckappas = 0.03            ckappad = 0.03            acde    = 1             
++moin    = 15              noff    = 0.9             voffcv  = 0.02          
+
++kt1     = -0.11           kt1l    = 0               kt2     = 0.022           ute     = -1.5          
++ua1     = 4.31e-009       ub1     = 7.61e-018       uc1     = -5.6e-011       prt     = 0             
++at      = 33000         
+
++fnoimod = 1               tnoimod = 0             
+
++jss     = 0.0001          jsws    = 1e-011          jswgs   = 1e-010          njs     = 1             
++ijthsfwd= 0.01            ijthsrev= 0.001           bvs     = 10              xjbvs   = 1             
++jsd     = 0.0001          jswd    = 1e-011          jswgd   = 1e-010          njd     = 1             
++ijthdfwd= 0.01            ijthdrev= 0.001           bvd     = 10              xjbvd   = 1             
++pbs     = 1               cjs     = 0.0005          mjs     = 0.5             pbsws   = 1             
++cjsws   = 5e-010          mjsws   = 0.33            pbswgs  = 1               cjswgs  = 3e-010        
++mjswgs  = 0.33            pbd     = 1               cjd     = 0.0005          mjd     = 0.5           
++pbswd   = 1               cjswd   = 5e-010          mjswd   = 0.33            pbswgd  = 1             
++cjswgd  = 5e-010          mjswgd  = 0.33            tpb     = 0.005           tcj     = 0.001         
++tpbsw   = 0.005           tcjsw   = 0.001           tpbswg  = 0.005           tcjswg  = 0.001         
++xtis    = 3               xtid    = 3             
+
++dmcg    = 0               dmci    = 0               dmdg    = 0               dmcgt   = 0             
++dwj     = 0               xgw     = 0               xgl     = 0             
+
++rshg    = 0.4             gbmin   = 1e-010          rbpb    = 5               rbpd    = 15            
++rbps    = 15              rbdb    = 15              rbsb    = 15              ngcon   = 1             
+
+
+
+
+===== _dvth_search.sp =====
+.include ./45nm_HP_nmos_ref_param.pm
+.include ./45nm_HP_nmos_target_param.pm
+
+.param vth0_ref = 0.468930
+.param vth0_target = 0.484215
+
+Mref    d1 0 0 0 nmos_ref    l=45n w=3200n
+Mtarget d2 0 0 0 nmos_target l=45n w=3200n
+
+Vref    d1 0 1.0
+Vtarget d2 0 1.0
+
+.control
+op
+print i(Vref) i(Vtarget)
+.endc
+.end
+
+===== _mc_trial.sp =====
+.include ./45nm_HP_nmos_ref_param.pm
+.include ./45nm_HP_nmos_target_param.pm
+
+.param vth0_ref = 0.455190
+.param vth0_target = 0.515103
+
+Mref    d1 0 0 0 nmos_ref    l=45n w=3200n
+Mtarget d2 0 0 0 nmos_target l=45n w=3200n
+
+Vref    d1 0 1.0
+Vtarget d2 0 1.0
+
+.control
+op
+print i(Vref) i(Vtarget)
+.endc
+.end
+
+===== mc_phase4_corrected.py =====
+
+===== mc_phase5_tattoo.py =====
+import subprocess
+import numpy as np
+
+np.random.seed(123)
+
+N_CHIPS = 100
+K_PAIRS = 4              # validated redundant array size from Phase 4
+VTH0_REF_NOMINAL = 0.46893
+DVTH_TATTOO_MV = 60.0    # intentional asymmetric-stress target (strong, clear bias)
+
+W_UM = 3.2
+L_UM = 0.045
+AVT_MV_UM = 4.5
+SIGMA_VTH_V = (AVT_MV_UM / np.sqrt(W_UM * L_UM)) / 1000.0
+print(f"Design point: W={W_UM}um, sigma_Vth={SIGMA_VTH_V*1000:.2f}mV, K={K_PAIRS} pairs/chip, "
+      f"N_CHIPS={N_CHIPS}, tattoo target dvth={DVTH_TATTOO_MV}mV")
+
+NETLIST_TEMPLATE = """.include ./45nm_HP_nmos_ref_param.pm
+.include ./45nm_HP_nmos_target_param.pm
+
+.param vth0_ref = {vth0_ref:.6f}
+.param vth0_target = {vth0_target:.6f}
+
+Mref    d1 0 0 0 nmos_ref    l=45n w={w_nm:.0f}n
+Mtarget d2 0 0 0 nmos_target l=45n w={w_nm:.0f}n
+
+Vref    d1 0 1.0
+Vtarget d2 0 1.0
+
+.control
+op
+print i(Vref) i(Vtarget)
+.endc
+.end
+"""
+
+def run_trial(vth0_ref, vth0_target, w_um):
+    w_nm = w_um * 1000.0
+    netlist = NETLIST_TEMPLATE.format(vth0_ref=vth0_ref, vth0_target=vth0_target, w_nm=w_nm)
+    with open("_mc_trial.sp", "w") as f:
+        f.write(netlist)
+    result = subprocess.run(["ngspice", "-b", "_mc_trial.sp"], capture_output=True, text=True)
+    i_ref = i_target = None
+    for line in result.stdout.splitlines():
+        line = line.strip()
+        if line.startswith("i(vref)"):
+            i_ref = abs(float(line.split("=")[1].strip()))
+        elif line.startswith("i(vtarget)"):
+            i_target = abs(float(line.split("=")[1].strip()))
+    if i_ref is None or i_target is None:
+        raise RuntimeError(f"Parse failure. Raw output:\n{result.stdout}")
+    return i_ref, i_target
+
+# Each chip gets ONE true physical tattoo realization: K independent mismatch draws
+# (Pelgrom-distributed) around the SAME intended stress target. This is the real,
+# deterministic, simulated part -- differences between chips here are genuine
+# manufacturing-mismatch physics, not assumed.
+all_i_ref = np.zeros((N_CHIPS, K_PAIRS))
+all_i_target = np.zeros((N_CHIPS, K_PAIRS))
+
+dvth_tattoo_v = DVTH_TATTOO_MV / 1000.0
+
+for chip in range(N_CHIPS):
+    for pair in range(K_PAIRS):
+        vth0_ref = VTH0_REF_NOMINAL + np.random.normal(0, SIGMA_VTH_V)
+        vth0_target = VTH0_REF_NOMINAL + dvth_tattoo_v + np.random.normal(0, SIGMA_VTH_V)
+        i_ref, i_target = run_trial(vth0_ref, vth0_target, W_UM)
+        all_i_ref[chip, pair] = i_ref
+        all_i_target[chip, pair] = i_target
+    if (chip + 1) % 20 == 0:
+        print(f"  {chip+1}/{N_CHIPS} chips done")
+
+np.savez(f"phase5_tattoo_uniqueness_K{K_PAIRS}_w{int(W_UM*1000)}.npz",
+          i_ref=all_i_ref, i_target=all_i_target,
+          w_um=W_UM, sigma_vth_mv=SIGMA_VTH_V*1000.0, k_pairs=K_PAIRS,
+          dvth_tattoo_mv=DVTH_TATTOO_MV)
+
+print(f"\nSaved raw physical simulation to phase5_tattoo_uniqueness_K{K_PAIRS}_w{int(W_UM*1000)}.npz")
+print("Run analyze_phase5_uniqueness.py next -- it adds the measurement-noise model")
+print("in Python (no new ngspice calls needed) to compute uniqueness vs. reliability.")
+===== mc_phase5_256bit.py =====
+import subprocess
+import numpy as np
+
+np.random.seed(2024)
+
+N_BITS = 256
+K_PAIRS = 4
+VTH0_REF_NOMINAL = 0.46893
+DVTH_BIT1_MV = 60.0   # stressed -> bit=1
+DVTH_BIT0_MV = 0.0    # unstressed -> bit=0
+
+W_UM = 3.2
+L_UM = 0.045
+AVT_MV_UM = 4.5
+SIGMA_VTH_V = (AVT_MV_UM / np.sqrt(W_UM * L_UM)) / 1000.0
+print(f"Design point: W={W_UM}um, sigma_Vth={SIGMA_VTH_V*1000:.2f}mV, K={K_PAIRS} pairs/bit, N_BITS={N_BITS}")
+
+NETLIST_TEMPLATE = """.include ./45nm_HP_nmos_ref_param.pm
+.include ./45nm_HP_nmos_target_param.pm
+
+.param vth0_ref = {vth0_ref:.6f}
+.param vth0_target = {vth0_target:.6f}
+
+Mref    d1 0 0 0 nmos_ref    l=45n w={w_nm:.0f}n
+Mtarget d2 0 0 0 nmos_target l=45n w={w_nm:.0f}n
+
+Vref    d1 0 1.0
+Vtarget d2 0 1.0
+
+.control
+op
+print i(Vref) i(Vtarget)
+.endc
+.end
+"""
+
+def run_trial(vth0_ref, vth0_target, w_um):
+    w_nm = w_um * 1000.0
+    netlist = NETLIST_TEMPLATE.format(vth0_ref=vth0_ref, vth0_target=vth0_target, w_nm=w_nm)
+    with open("_mc_trial.sp", "w") as f:
+        f.write(netlist)
+    result = subprocess.run(["ngspice", "-b", "_mc_trial.sp"], capture_output=True, text=True)
+    i_ref = i_target = None
+    for line in result.stdout.splitlines():
+        line = line.strip()
+        if line.startswith("i(vref)"):
+            i_ref = abs(float(line.split("=")[1].strip()))
+        elif line.startswith("i(vtarget)"):
+            i_target = abs(float(line.split("=")[1].strip()))
+    if i_ref is None or i_target is None:
+        raise RuntimeError(f"Parse failure. Raw output:\n{result.stdout}")
+    return i_ref, i_target
+
+# The secret message: a fixed random 256-bit key (ground truth)
+secret_bits = np.random.randint(0, 2, size=N_BITS)
+print(f"Secret key (first 32 bits shown): {''.join(map(str, secret_bits[:32]))}...")
+
+measured_ratio = np.zeros(N_BITS)
+
+for bit_idx in range(N_BITS):
+    dvth_mv = DVTH_BIT1_MV if secret_bits[bit_idx] == 1 else DVTH_BIT0_MV
+    dvth_v = dvth_mv / 1000.0
+
+    pair_ratios = []
+    for pair in range(K_PAIRS):
+        vth0_ref = VTH0_REF_NOMINAL + np.random.normal(0, SIGMA_VTH_V)
+        vth0_target = VTH0_REF_NOMINAL + dvth_v + np.random.normal(0, SIGMA_VTH_V)
+        i_ref, i_target = run_trial(vth0_ref, vth0_target, W_UM)
+        pair_ratios.append(i_target / i_ref)
+
+    measured_ratio[bit_idx] = np.mean(pair_ratios)
+
+    if (bit_idx + 1) % 32 == 0:
+        print(f"  {bit_idx+1}/{N_BITS} bit-cells done")
+
+np.savez("phase5_256bit_readback.npz",
+         secret_bits=secret_bits, measured_ratio=measured_ratio,
+         w_um=W_UM, sigma_vth_mv=SIGMA_VTH_V*1000.0, k_pairs=K_PAIRS,
+         dvth_bit1_mv=DVTH_BIT1_MV, dvth_bit0_mv=DVTH_BIT0_MV)
+
+# --- Decode using midpoint of the two populations actually measured ---
+mean1 = measured_ratio[secret_bits == 1].mean()
+mean0 = measured_ratio[secret_bits == 0].mean()
+threshold = (mean1 + mean0) / 2
+print(f"\nBit=1 population mean ratio: {mean1:.4f}")
+print(f"Bit=0 population mean ratio: {mean0:.4f}")
+print(f"Decision threshold: {threshold:.4f}")
+
+if mean1 > mean0:
+    read_bits = (measured_ratio >= threshold).astype(int)
+else:
+    read_bits = (measured_ratio <= threshold).astype(int)
+
+n_errors = np.sum(read_bits != secret_bits)
+ber = n_errors / N_BITS
+print(f"\nBit errors (raw process-mismatch only, no measurement noise): {n_errors}/{N_BITS}")
+print(f"Raw BER = {ber*100:.3f}%")
+
+print("\nSaved to phase5_256bit_readback.npz")

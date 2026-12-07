@@ -1,0 +1,2517 @@
+
+.step run=1 vdd_now=1.4
+solver = Normal
+Maximum thread count: 14
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=2 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=3 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=4 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=5 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=6 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=7 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=8 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=9 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=10 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=11 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=12 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=13 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=14 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=15 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=16 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=17 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=18 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=19 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=20 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=21 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=22 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=23 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=24 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=25 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=26 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=27 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=28 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=29 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=30 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=31 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=32 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=33 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=34 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=35 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=36 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=37 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=38 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=39 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=40 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=41 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=42 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=43 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=44 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=45 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=46 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=47 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=48 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=49 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=50 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=51 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=52 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=53 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=54 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=55 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=56 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=57 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=58 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=59 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=60 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=61 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=62 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=63 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=64 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=65 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=66 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=67 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=68 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=69 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=70 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=71 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=72 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=73 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=74 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=75 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=76 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=77 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=78 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=79 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=80 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=81 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=82 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=83 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=84 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=85 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=86 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=87 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=88 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=89 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=90 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=91 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=92 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=93 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=94 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=95 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=96 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=97 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=98 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=99 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=100 vdd_now=1.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=1 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=2 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=3 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=4 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=5 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=6 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=7 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=8 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=9 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=10 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=11 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=12 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=13 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=14 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=15 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=16 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=17 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=18 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=19 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=20 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=21 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=22 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=23 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=24 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=25 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=26 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=27 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=28 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=29 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=30 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=31 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=32 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=33 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=34 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=35 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=36 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=37 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=38 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=39 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=40 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=41 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=42 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=43 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=44 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=45 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=46 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=47 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=48 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=49 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=50 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=51 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=52 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=53 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=54 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=55 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=56 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=57 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=58 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=59 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=60 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=61 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=62 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=63 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=64 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=65 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=66 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=67 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=68 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=69 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=70 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=71 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=72 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=73 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=74 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=75 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=76 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=77 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=78 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=79 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=80 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=81 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=82 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=83 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=84 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=85 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=86 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=87 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=88 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=89 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=90 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=91 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=92 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=93 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=94 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=95 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=96 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=97 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=98 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=99 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=100 vdd_now=1.6
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=1 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=2 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=3 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=4 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=5 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=6 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=7 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=8 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=9 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=10 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=11 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=12 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=13 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=14 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=15 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=16 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=17 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=18 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=19 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=20 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=21 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=22 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=23 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=24 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=25 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=26 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=27 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=28 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=29 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=30 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=31 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=32 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=33 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=34 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=35 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=36 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=37 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=38 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=39 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=40 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=41 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=42 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=43 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=44 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=45 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=46 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=47 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=48 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=49 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=50 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=51 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=52 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=53 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=54 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=55 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=56 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=57 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=58 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=59 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=60 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=61 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=62 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=63 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=64 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=65 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=66 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=67 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=68 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=69 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=70 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=71 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=72 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=73 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=74 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=75 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=76 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=77 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=78 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=79 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=80 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=81 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=82 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=83 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=84 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=85 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=86 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=87 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=88 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=89 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=90 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=91 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=92 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=93 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=94 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=95 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=96 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=97 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=98 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=99 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=100 vdd_now=1.8
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=1 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=2 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=3 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=4 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=5 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=6 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=7 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=8 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=9 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=10 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=11 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=12 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=13 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=14 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=15 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=16 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=17 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=18 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=19 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=20 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=21 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=22 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=23 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=24 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=25 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=26 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=27 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=28 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=29 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=30 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=31 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=32 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=33 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=34 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=35 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=36 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=37 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=38 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=39 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=40 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=41 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=42 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=43 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=44 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=45 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=46 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=47 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=48 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=49 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=50 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=51 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=52 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=53 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=54 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=55 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=56 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=57 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=58 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=59 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=60 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=61 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=62 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=63 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=64 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=65 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=66 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=67 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=68 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=69 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=70 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=71 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=72 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=73 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=74 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=75 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=76 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=77 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=78 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=79 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=80 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=81 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=82 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=83 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=84 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=85 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=86 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=87 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=88 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=89 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=90 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=91 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=92 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=93 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=94 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=95 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=96 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=97 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=98 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=99 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=100 vdd_now=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=1 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=2 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=3 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=4 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=5 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=6 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=7 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=8 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=9 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=10 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=11 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=12 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=13 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=14 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=15 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=16 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=17 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=18 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=19 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=20 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=21 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=22 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=23 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=24 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=25 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=26 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=27 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=28 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=29 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=30 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=31 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=32 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=33 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=34 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=35 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=36 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=37 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=38 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=39 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=40 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=41 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=42 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=43 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=44 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=45 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=46 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=47 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=48 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=49 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=50 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=51 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=52 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=53 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=54 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=55 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=56 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=57 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=58 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=59 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=60 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=61 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=62 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=63 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=64 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=65 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=66 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=67 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=68 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=69 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=70 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=71 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=72 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=73 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=74 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=75 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=76 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=77 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=78 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=79 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=80 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=81 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=82 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=83 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=84 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=85 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=86 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=87 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=88 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=89 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=90 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=91 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=92 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=93 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=94 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=95 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=96 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=97 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=98 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=99 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+
+.step run=100 vdd_now=2.2
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 50.352 seconds.
+
+Files loaded:
+/Users/meharkapoor7/VLSI/SRAM 6T CELL/phase4_voltage_dib1.net
+/Users/meharkapoor7/Library/Application Support/LTspice/Bottles/ltspice/drive_c/users/crossover/AppData/Local/LTspice/lib/cmp/standard.mos
+
+
+Measurement: iref
+  step	AVG(I(Vsense_r) )	FROM	TO
+     1	4.11418632496e-09	6e-08	1e-07
+     2	3.39958661222e-09	6e-08	1e-07
+     3	3.49455464565e-09	6e-08	1e-07
+     4	3.36074568175e-09	6e-08	1e-07
+     5	3.16067261252e-09	6e-08	1e-07
+     6	3.18921022924e-09	6e-08	1e-07
+     7	4.05814404303e-09	6e-08	1e-07
+     8	3.34058758433e-09	6e-08	1e-07
+     9	3.55625884296e-09	6e-08	1e-07
+    10	3.75740194513e-09	6e-08	1e-07
+    11	4.03703381835e-09	6e-08	1e-07
+    12	3.98004740276e-09	6e-08	1e-07
+    13	4.27840740613e-09	6e-08	1e-07
+    14	4.42901182396e-09	6e-08	1e-07
+    15	4.00922317567e-09	6e-08	1e-07
+    16	3.81893094925e-09	6e-08	1e-07
+    17	4.09412104219e-09	6e-08	1e-07
+    18	3.29752225526e-09	6e-08	1e-07
+    19	3.13835024634e-09	6e-08	1e-07
+    20	3.85941589798e-09	6e-08	1e-07
+    21	3.11757997195e-09	6e-08	1e-07
+    22	3.09479508687e-09	6e-08	1e-07
+    23	4.55399673527e-09	6e-08	1e-07
+    24	3.31826721656e-09	6e-08	1e-07
+    25	2.99515523494e-09	6e-08	1e-07
+    26	3.98513577693e-09	6e-08	1e-07
+    27	3.67660746292e-09	6e-08	1e-07
+    28	3.69140140677e-09	6e-08	1e-07
+    29	3.3664682153e-09	6e-08	1e-07
+    30	3.59052587661e-09	6e-08	1e-07
+    31	4.02783140174e-09	6e-08	1e-07
+    32	3.77256537121e-09	6e-08	1e-07
+    33	3.85249787626e-09	6e-08	1e-07
+    34	3.49098527863e-09	6e-08	1e-07
+    35	3.65142427405e-09	6e-08	1e-07
+    36	3.78159592529e-09	6e-08	1e-07
+    37	3.16869086525e-09	6e-08	1e-07
+    38	3.96223365228e-09	6e-08	1e-07
+    39	3.2646481074e-09	6e-08	1e-07
+    40	3.55832807663e-09	6e-08	1e-07
+    41	3.21210258391e-09	6e-08	1e-07
+    42	4.13534051447e-09	6e-08	1e-07
+    43	3.16036974368e-09	6e-08	1e-07
+    44	4.15297840561e-09	6e-08	1e-07
+    45	3.38130456967e-09	6e-08	1e-07
+    46	3.16929660293e-09	6e-08	1e-07
+    47	4.02522237764e-09	6e-08	1e-07
+    48	3.38633676655e-09	6e-08	1e-07
+    49	3.11827097476e-09	6e-08	1e-07
+    50	4.23865831322e-09	6e-08	1e-07
+    51	3.58854568283e-09	6e-08	1e-07
+    52	3.81620957057e-09	6e-08	1e-07
+    53	3.60070795402e-09	6e-08	1e-07
+    54	3.6780818391e-09	6e-08	1e-07
+    55	3.91482846141e-09	6e-08	1e-07
+    56	4.2683829804e-09	6e-08	1e-07
+    57	4.54971793573e-09	6e-08	1e-07
+    58	3.64190166913e-09	6e-08	1e-07
+    59	3.598064513e-09	6e-08	1e-07
+    60	3.74991859786e-09	6e-08	1e-07
+    61	4.57722570957e-09	6e-08	1e-07
+    62	3.62682373023e-09	6e-08	1e-07
+    63	3.38806360745e-09	6e-08	1e-07
+    64	3.68233998849e-09	6e-08	1e-07
+    65	4.49978188044e-09	6e-08	1e-07
+    66	2.94647684029e-09	6e-08	1e-07
+    67	3.52176665608e-09	6e-08	1e-07
+    68	3.47127682154e-09	6e-08	1e-07
+    69	4.01626465418e-09	6e-08	1e-07
+    70	3.69180375159e-09	6e-08	1e-07
+    71	3.15286263764e-09	6e-08	1e-07
+    72	3.93134147458e-09	6e-08	1e-07
+    73	3.83308540464e-09	6e-08	1e-07
+    74	3.76213016295e-09	6e-08	1e-07
+    75	3.39489392154e-09	6e-08	1e-07
+    76	3.76783049205e-09	6e-08	1e-07
+    77	3.41249517533e-09	6e-08	1e-07
+    78	3.35048833122e-09	6e-08	1e-07
+    79	4.0127901002e-09	6e-08	1e-07
+    80	3.50132434157e-09	6e-08	1e-07
+    81	3.63882923793e-09	6e-08	1e-07
+    82	3.14913184418e-09	6e-08	1e-07
+    83	3.49635387308e-09	6e-08	1e-07
+    84	3.72504338486e-09	6e-08	1e-07
+    85	3.90482268742e-09	6e-08	1e-07
+    86	3.87187482076e-09	6e-08	1e-07
+    87	3.13808001806e-09	6e-08	1e-07
+    88	2.99684432825e-09	6e-08	1e-07
+    89	3.56657081646e-09	6e-08	1e-07
+    90	3.31214011773e-09	6e-08	1e-07
+    91	4.02383815157e-09	6e-08	1e-07
+    92	3.76245079537e-09	6e-08	1e-07
+    93	3.54143603332e-09	6e-08	1e-07
+    94	3.50727202835e-09	6e-08	1e-07
+    95	3.41089423372e-09	6e-08	1e-07
+    96	3.96529253877e-09	6e-08	1e-07
+    97	4.37054348268e-09	6e-08	1e-07
+    98	3.20018900268e-09	6e-08	1e-07
+    99	3.88112830763e-09	6e-08	1e-07
+   100	3.43611894493e-09	6e-08	1e-07
+   101	6.02110672432e-09	6e-08	1e-07
+   102	5.54442047829e-09	6e-08	1e-07
+   103	6.9797012614e-09	6e-08	1e-07
+   104	6.00080030111e-09	6e-08	1e-07
+   105	6.30843421945e-09	6e-08	1e-07
+   106	5.59138557677e-09	6e-08	1e-07
+   107	6.15475492793e-09	6e-08	1e-07
+   108	5.46019052195e-09	6e-08	1e-07
+   109	6.74246170007e-09	6e-08	1e-07
+   110	6.3218124069e-09	6e-08	1e-07
+   111	6.88145362914e-09	6e-08	1e-07
+   112	6.59100907185e-09	6e-08	1e-07
+   113	4.89177143237e-09	6e-08	1e-07
+   114	5.44648104394e-09	6e-08	1e-07
+   115	7.09054637227e-09	6e-08	1e-07
+   116	6.70828814719e-09	6e-08	1e-07
+   117	5.22635490441e-09	6e-08	1e-07
+   118	5.97247540313e-09	6e-08	1e-07
+   119	5.92203575067e-09	6e-08	1e-07
+   120	6.58794840902e-09	6e-08	1e-07
+   121	5.60739188415e-09	6e-08	1e-07
+   122	6.7168319795e-09	6e-08	1e-07
+   123	6.83168410731e-09	6e-08	1e-07
+   124	5.59334800698e-09	6e-08	1e-07
+   125	6.57517329472e-09	6e-08	1e-07
+   126	5.3259796573e-09	6e-08	1e-07
+   127	6.03567507084e-09	6e-08	1e-07
+   128	6.85098999753e-09	6e-08	1e-07
+   129	6.91582746626e-09	6e-08	1e-07
+   130	4.94170748766e-09	6e-08	1e-07
+   131	6.66417765416e-09	6e-08	1e-07
+   132	6.20611961821e-09	6e-08	1e-07
+   133	6.20368867388e-09	6e-08	1e-07
+   134	6.43956044044e-09	6e-08	1e-07
+   135	4.64057059446e-09	6e-08	1e-07
+   136	5.9132143626e-09	6e-08	1e-07
+   137	6.01683725065e-09	6e-08	1e-07
+   138	8.00682187218e-09	6e-08	1e-07
+   139	6.06641803458e-09	6e-08	1e-07
+   140	5.12557640774e-09	6e-08	1e-07
+   141	6.47265174791e-09	6e-08	1e-07
+   142	6.08230266152e-09	6e-08	1e-07
+   143	5.20543341764e-09	6e-08	1e-07
+   144	6.49679643416e-09	6e-08	1e-07
+   145	5.60307134023e-09	6e-08	1e-07
+   146	5.43756595306e-09	6e-08	1e-07
+   147	6.40118713591e-09	6e-08	1e-07
+   148	5.87319748391e-09	6e-08	1e-07
+   149	4.41430758613e-09	6e-08	1e-07
+   150	5.99420113545e-09	6e-08	1e-07
+   151	5.35754240971e-09	6e-08	1e-07
+   152	6.18886852876e-09	6e-08	1e-07
+   153	5.607361242e-09	6e-08	1e-07
+   154	6.04768590762e-09	6e-08	1e-07
+   155	5.29286348084e-09	6e-08	1e-07
+   156	5.75930103608e-09	6e-08	1e-07
+   157	5.50259748876e-09	6e-08	1e-07
+   158	5.26221866081e-09	6e-08	1e-07
+   159	5.91150151053e-09	6e-08	1e-07
+   160	5.91614846001e-09	6e-08	1e-07
+   161	5.0924593431e-09	6e-08	1e-07
+   162	6.35687280592e-09	6e-08	1e-07
+   163	6.27658369723e-09	6e-08	1e-07
+   164	4.77509720653e-09	6e-08	1e-07
+   165	6.34812646893e-09	6e-08	1e-07
+   166	4.99153074429e-09	6e-08	1e-07
+   167	6.17913276102e-09	6e-08	1e-07
+   168	6.33448715703e-09	6e-08	1e-07
+   169	6.69502941974e-09	6e-08	1e-07
+   170	6.32199004258e-09	6e-08	1e-07
+   171	5.043733875e-09	6e-08	1e-07
+   172	4.71167505012e-09	6e-08	1e-07
+   173	5.33623234488e-09	6e-08	1e-07
+   174	6.10319572658e-09	6e-08	1e-07
+   175	6.84122980488e-09	6e-08	1e-07
+   176	6.38877795112e-09	6e-08	1e-07
+   177	5.92030113822e-09	6e-08	1e-07
+   178	4.67392524684e-09	6e-08	1e-07
+   179	4.61931026763e-09	6e-08	1e-07
+   180	6.34239860631e-09	6e-08	1e-07
+   181	5.27323651411e-09	6e-08	1e-07
+   182	5.68341373963e-09	6e-08	1e-07
+   183	6.08934502821e-09	6e-08	1e-07
+   184	6.32953911505e-09	6e-08	1e-07
+   185	5.83350701078e-09	6e-08	1e-07
+   186	5.28336308037e-09	6e-08	1e-07
+   187	5.07849806652e-09	6e-08	1e-07
+   188	5.72855318736e-09	6e-08	1e-07
+   189	6.39156461091e-09	6e-08	1e-07
+   190	6.99222146849e-09	6e-08	1e-07
+   191	5.74033665046e-09	6e-08	1e-07
+   192	6.97005475558e-09	6e-08	1e-07
+   193	5.56752910441e-09	6e-08	1e-07
+   194	6.31721164268e-09	6e-08	1e-07
+   195	5.50073497862e-09	6e-08	1e-07
+   196	7.06774549996e-09	6e-08	1e-07
+   197	6.99784852287e-09	6e-08	1e-07
+   198	6.07799632846e-09	6e-08	1e-07
+   199	5.94975713141e-09	6e-08	1e-07
+   200	6.98853686032e-09	6e-08	1e-07
+   201	1.11217692833e-08	6e-08	1e-07
+   202	9.92685311729e-09	6e-08	1e-07
+   203	1.00288932714e-08	6e-08	1e-07
+   204	1.26732562222e-08	6e-08	1e-07
+   205	1.03791073514e-08	6e-08	1e-07
+   206	1.00478780851e-08	6e-08	1e-07
+   207	1.11412390424e-08	6e-08	1e-07
+   208	9.14309250533e-09	6e-08	1e-07
+   209	1.04161328451e-08	6e-08	1e-07
+   210	9.111266408e-09	6e-08	1e-07
+   211	9.27763732505e-09	6e-08	1e-07
+   212	1.13998321893e-08	6e-08	1e-07
+   213	9.20527298832e-09	6e-08	1e-07
+   214	9.72473124249e-09	6e-08	1e-07
+   215	8.53240855747e-09	6e-08	1e-07
+   216	1.16936194061e-08	6e-08	1e-07
+   217	1.16050733467e-08	6e-08	1e-07
+   218	9.12855746548e-09	6e-08	1e-07
+   219	1.09192432873e-08	6e-08	1e-07
+   220	9.6098453639e-09	6e-08	1e-07
+   221	1.01636228322e-08	6e-08	1e-07
+   222	9.02481644972e-09	6e-08	1e-07
+   223	9.35832478178e-09	6e-08	1e-07
+   224	8.75957173463e-09	6e-08	1e-07
+   225	1.02559747361e-08	6e-08	1e-07
+   226	9.99213689568e-09	6e-08	1e-07
+   227	9.11216258004e-09	6e-08	1e-07
+   228	1.12060574153e-08	6e-08	1e-07
+   229	1.08583693148e-08	6e-08	1e-07
+   230	9.93895188372e-09	6e-08	1e-07
+   231	1.12753903991e-08	6e-08	1e-07
+   232	1.01901109772e-08	6e-08	1e-07
+   233	8.88940743238e-09	6e-08	1e-07
+   234	7.94083376832e-09	6e-08	1e-07
+   235	9.61520196796e-09	6e-08	1e-07
+   236	8.74408012664e-09	6e-08	1e-07
+   237	9.56755652481e-09	6e-08	1e-07
+   238	1.09882947186e-08	6e-08	1e-07
+   239	9.62389545833e-09	6e-08	1e-07
+   240	1.06182014292e-08	6e-08	1e-07
+   241	1.16199121436e-08	6e-08	1e-07
+   242	1.05327293554e-08	6e-08	1e-07
+   243	1.07677804451e-08	6e-08	1e-07
+   244	9.40318578558e-09	6e-08	1e-07
+   245	1.01759765059e-08	6e-08	1e-07
+   246	1.00414538906e-08	6e-08	1e-07
+   247	1.00557588922e-08	6e-08	1e-07
+   248	1.18608500799e-08	6e-08	1e-07
+   249	1.06358513108e-08	6e-08	1e-07
+   250	9.75211289501e-09	6e-08	1e-07
+   251	9.12718789435e-09	6e-08	1e-07
+   252	9.04885766318e-09	6e-08	1e-07
+   253	1.07738307165e-08	6e-08	1e-07
+   254	7.59762652791e-09	6e-08	1e-07
+   255	9.03933106144e-09	6e-08	1e-07
+   256	1.07706963348e-08	6e-08	1e-07
+   257	9.64803170689e-09	6e-08	1e-07
+   258	1.0066141698e-08	6e-08	1e-07
+   259	1.02537915936e-08	6e-08	1e-07
+   260	1.08308002566e-08	6e-08	1e-07
+   261	1.14778790916e-08	6e-08	1e-07
+   262	1.07391295856e-08	6e-08	1e-07
+   263	1.09367528367e-08	6e-08	1e-07
+   264	9.56439905053e-09	6e-08	1e-07
+   265	8.55898996121e-09	6e-08	1e-07
+   266	9.47020328824e-09	6e-08	1e-07
+   267	1.06042108427e-08	6e-08	1e-07
+   268	1.05359418967e-08	6e-08	1e-07
+   269	9.49906997504e-09	6e-08	1e-07
+   270	1.06025437319e-08	6e-08	1e-07
+   271	1.14504263848e-08	6e-08	1e-07
+   272	9.65641966388e-09	6e-08	1e-07
+   273	1.10113989038e-08	6e-08	1e-07
+   274	8.99076635363e-09	6e-08	1e-07
+   275	9.36850153011e-09	6e-08	1e-07
+   276	1.11826654603e-08	6e-08	1e-07
+   277	8.73253647172e-09	6e-08	1e-07
+   278	1.00121058111e-08	6e-08	1e-07
+   279	9.94668702959e-09	6e-08	1e-07
+   280	7.13588432788e-09	6e-08	1e-07
+   281	1.34159687803e-08	6e-08	1e-07
+   282	8.00473198836e-09	6e-08	1e-07
+   283	1.12125686513e-08	6e-08	1e-07
+   284	9.67993951662e-09	6e-08	1e-07
+   285	8.79043682289e-09	6e-08	1e-07
+   286	9.02634589294e-09	6e-08	1e-07
+   287	1.11261728719e-08	6e-08	1e-07
+   288	1.12475291303e-08	6e-08	1e-07
+   289	1.10471400916e-08	6e-08	1e-07
+   290	1.1378668674e-08	6e-08	1e-07
+   291	1.04577928539e-08	6e-08	1e-07
+   292	9.45876177382e-09	6e-08	1e-07
+   293	1.122170179e-08	6e-08	1e-07
+   294	1.2489600465e-08	6e-08	1e-07
+   295	9.13302411476e-09	6e-08	1e-07
+   296	1.02949941905e-08	6e-08	1e-07
+   297	1.17558558443e-08	6e-08	1e-07
+   298	7.78619568819e-09	6e-08	1e-07
+   299	9.28898113984e-09	6e-08	1e-07
+   300	1.32386412943e-08	6e-08	1e-07
+   301	1.93990583597e-08	6e-08	1e-07
+   302	1.60094781876e-08	6e-08	1e-07
+   303	1.55451171935e-08	6e-08	1e-07
+   304	1.48470737926e-08	6e-08	1e-07
+   305	1.68259077782e-08	6e-08	1e-07
+   306	1.83190174141e-08	6e-08	1e-07
+   307	1.60540878369e-08	6e-08	1e-07
+   308	1.56164912113e-08	6e-08	1e-07
+   309	1.4788822611e-08	6e-08	1e-07
+   310	1.69142904127e-08	6e-08	1e-07
+   311	2.09489261493e-08	6e-08	1e-07
+   312	1.48507863784e-08	6e-08	1e-07
+   313	1.48612739892e-08	6e-08	1e-07
+   314	1.45306637833e-08	6e-08	1e-07
+   315	1.98611669333e-08	6e-08	1e-07
+   316	2.05113721563e-08	6e-08	1e-07
+   317	1.45276626284e-08	6e-08	1e-07
+   318	1.67008167296e-08	6e-08	1e-07
+   319	1.97401988089e-08	6e-08	1e-07
+   320	1.68345355433e-08	6e-08	1e-07
+   321	1.78939103534e-08	6e-08	1e-07
+   322	1.8645625488e-08	6e-08	1e-07
+   323	1.47881236146e-08	6e-08	1e-07
+   324	1.49743257793e-08	6e-08	1e-07
+   325	1.48204355455e-08	6e-08	1e-07
+   326	1.90752658113e-08	6e-08	1e-07
+   327	1.99041814142e-08	6e-08	1e-07
+   328	1.73259859793e-08	6e-08	1e-07
+   329	1.79285564172e-08	6e-08	1e-07
+   330	1.38376901049e-08	6e-08	1e-07
+   331	1.55630299759e-08	6e-08	1e-07
+   332	1.65248934536e-08	6e-08	1e-07
+   333	1.99509671006e-08	6e-08	1e-07
+   334	1.85854016621e-08	6e-08	1e-07
+   335	1.82848829411e-08	6e-08	1e-07
+   336	1.63432538613e-08	6e-08	1e-07
+   337	1.53230512723e-08	6e-08	1e-07
+   338	1.69155107699e-08	6e-08	1e-07
+   339	2.12019983792e-08	6e-08	1e-07
+   340	1.77445631522e-08	6e-08	1e-07
+   341	1.95123615043e-08	6e-08	1e-07
+   342	2.20013802732e-08	6e-08	1e-07
+   343	1.88152871061e-08	6e-08	1e-07
+   344	1.50154555456e-08	6e-08	1e-07
+   345	1.70198575233e-08	6e-08	1e-07
+   346	1.86533668511e-08	6e-08	1e-07
+   347	1.891976531e-08	6e-08	1e-07
+   348	1.77523666878e-08	6e-08	1e-07
+   349	1.62472577614e-08	6e-08	1e-07
+   350	1.45090393033e-08	6e-08	1e-07
+   351	1.80261334748e-08	6e-08	1e-07
+   352	1.67752922664e-08	6e-08	1e-07
+   353	2.05714769663e-08	6e-08	1e-07
+   354	1.59805857436e-08	6e-08	1e-07
+   355	1.98619396485e-08	6e-08	1e-07
+   356	1.57383510668e-08	6e-08	1e-07
+   357	1.5626794081e-08	6e-08	1e-07
+   358	1.55326009832e-08	6e-08	1e-07
+   359	1.33589006523e-08	6e-08	1e-07
+   360	1.88779676335e-08	6e-08	1e-07
+   361	1.53061368024e-08	6e-08	1e-07
+   362	1.48392276245e-08	6e-08	1e-07
+   363	1.53029571237e-08	6e-08	1e-07
+   364	1.96367828664e-08	6e-08	1e-07
+   365	1.91454621046e-08	6e-08	1e-07
+   366	1.55494337406e-08	6e-08	1e-07
+   367	1.68699063607e-08	6e-08	1e-07
+   368	1.76263181828e-08	6e-08	1e-07
+   369	1.53763632937e-08	6e-08	1e-07
+   370	1.60284887585e-08	6e-08	1e-07
+   371	1.65893769832e-08	6e-08	1e-07
+   372	2.0439911097e-08	6e-08	1e-07
+   373	1.64991078577e-08	6e-08	1e-07
+   374	1.45622003345e-08	6e-08	1e-07
+   375	1.64879860876e-08	6e-08	1e-07
+   376	1.60635220681e-08	6e-08	1e-07
+   377	1.62823194927e-08	6e-08	1e-07
+   378	1.61206337168e-08	6e-08	1e-07
+   379	1.54159884857e-08	6e-08	1e-07
+   380	1.44209648667e-08	6e-08	1e-07
+   381	1.47619090285e-08	6e-08	1e-07
+   382	1.54302028932e-08	6e-08	1e-07
+   383	1.48956553758e-08	6e-08	1e-07
+   384	1.6013238735e-08	6e-08	1e-07
+   385	1.67957967534e-08	6e-08	1e-07
+   386	1.61974593738e-08	6e-08	1e-07
+   387	1.79584578319e-08	6e-08	1e-07
+   388	1.43035530087e-08	6e-08	1e-07
+   389	1.36132181083e-08	6e-08	1e-07
+   390	1.25076091706e-08	6e-08	1e-07
+   391	1.85029858102e-08	6e-08	1e-07
+   392	1.53733505925e-08	6e-08	1e-07
+   393	1.71614367162e-08	6e-08	1e-07
+   394	1.65986371314e-08	6e-08	1e-07
+   395	1.77262489132e-08	6e-08	1e-07
+   396	1.54394079743e-08	6e-08	1e-07
+   397	1.74073520043e-08	6e-08	1e-07
+   398	2.08276720315e-08	6e-08	1e-07
+   399	1.65578128986e-08	6e-08	1e-07
+   400	1.52606212112e-08	6e-08	1e-07
+   401	3.19415427441e-08	6e-08	1e-07
+   402	2.52546037416e-08	6e-08	1e-07
+   403	2.75672640271e-08	6e-08	1e-07
+   404	3.36869021567e-08	6e-08	1e-07
+   405	2.50635547871e-08	6e-08	1e-07
+   406	2.6818080201e-08	6e-08	1e-07
+   407	3.03112273059e-08	6e-08	1e-07
+   408	2.74888538598e-08	6e-08	1e-07
+   409	2.74305396175e-08	6e-08	1e-07
+   410	2.76991709569e-08	6e-08	1e-07
+   411	2.58767176575e-08	6e-08	1e-07
+   412	2.91135329178e-08	6e-08	1e-07
+   413	2.6514136664e-08	6e-08	1e-07
+   414	2.54598280236e-08	6e-08	1e-07
+   415	2.57567087658e-08	6e-08	1e-07
+   416	2.61937600499e-08	6e-08	1e-07
+   417	2.98707725221e-08	6e-08	1e-07
+   418	2.79645337997e-08	6e-08	1e-07
+   419	3.25348032959e-08	6e-08	1e-07
+   420	2.88256849501e-08	6e-08	1e-07
+   421	2.64840807063e-08	6e-08	1e-07
+   422	2.28131220581e-08	6e-08	1e-07
+   423	2.66422208739e-08	6e-08	1e-07
+   424	2.87821144696e-08	6e-08	1e-07
+   425	2.32632810793e-08	6e-08	1e-07
+   426	2.60073562686e-08	6e-08	1e-07
+   427	3.09940162424e-08	6e-08	1e-07
+   428	3.15384802718e-08	6e-08	1e-07
+   429	2.19995666129e-08	6e-08	1e-07
+   430	2.90431216854e-08	6e-08	1e-07
+   431	2.48540032999e-08	6e-08	1e-07
+   432	3.23657687318e-08	6e-08	1e-07
+   433	2.47146729748e-08	6e-08	1e-07
+   434	2.81386842715e-08	6e-08	1e-07
+   435	2.72086833064e-08	6e-08	1e-07
+   436	2.59034944605e-08	6e-08	1e-07
+   437	3.52483091604e-08	6e-08	1e-07
+   438	2.43667948041e-08	6e-08	1e-07
+   439	2.65897668328e-08	6e-08	1e-07
+   440	2.97533730986e-08	6e-08	1e-07
+   441	2.62755577296e-08	6e-08	1e-07
+   442	2.72922786593e-08	6e-08	1e-07
+   443	2.63137067691e-08	6e-08	1e-07
+   444	2.377010766e-08	6e-08	1e-07
+   445	2.65949555711e-08	6e-08	1e-07
+   446	2.81954477543e-08	6e-08	1e-07
+   447	3.07809457922e-08	6e-08	1e-07
+   448	2.39646169575e-08	6e-08	1e-07
+   449	2.88952985983e-08	6e-08	1e-07
+   450	3.11177643652e-08	6e-08	1e-07
+   451	2.47764919692e-08	6e-08	1e-07
+   452	2.23108322928e-08	6e-08	1e-07
+   453	2.97115967385e-08	6e-08	1e-07
+   454	2.33651391568e-08	6e-08	1e-07
+   455	2.92948865166e-08	6e-08	1e-07
+   456	3.01436244854e-08	6e-08	1e-07
+   457	2.43656739229e-08	6e-08	1e-07
+   458	2.36022845712e-08	6e-08	1e-07
+   459	3.21031166095e-08	6e-08	1e-07
+   460	2.64819099982e-08	6e-08	1e-07
+   461	2.61270134416e-08	6e-08	1e-07
+   462	2.72005316049e-08	6e-08	1e-07
+   463	3.74227262511e-08	6e-08	1e-07
+   464	2.53029988073e-08	6e-08	1e-07
+   465	2.60441144206e-08	6e-08	1e-07
+   466	2.44436275665e-08	6e-08	1e-07
+   467	2.8957019893e-08	6e-08	1e-07
+   468	2.96086160034e-08	6e-08	1e-07
+   469	2.94095361397e-08	6e-08	1e-07
+   470	3.15066905898e-08	6e-08	1e-07
+   471	2.83365899634e-08	6e-08	1e-07
+   472	3.43695241156e-08	6e-08	1e-07
+   473	2.84938845852e-08	6e-08	1e-07
+   474	2.58939323316e-08	6e-08	1e-07
+   475	2.81639014332e-08	6e-08	1e-07
+   476	3.24411111308e-08	6e-08	1e-07
+   477	2.58574157641e-08	6e-08	1e-07
+   478	2.25274838783e-08	6e-08	1e-07
+   479	3.18327089133e-08	6e-08	1e-07
+   480	2.6855261126e-08	6e-08	1e-07
+   481	2.71423115095e-08	6e-08	1e-07
+   482	2.86800325711e-08	6e-08	1e-07
+   483	2.45041622548e-08	6e-08	1e-07
+   484	2.94760891251e-08	6e-08	1e-07
+   485	2.9073316199e-08	6e-08	1e-07
+   486	3.04546006191e-08	6e-08	1e-07
+   487	2.72099196508e-08	6e-08	1e-07
+   488	2.73215512436e-08	6e-08	1e-07
+   489	2.46116300673e-08	6e-08	1e-07
+   490	2.62134065565e-08	6e-08	1e-07
+   491	2.83495591446e-08	6e-08	1e-07
+   492	2.40227659987e-08	6e-08	1e-07
+   493	2.30495871278e-08	6e-08	1e-07
+   494	2.53347298695e-08	6e-08	1e-07
+   495	2.62485571056e-08	6e-08	1e-07
+   496	2.84151084884e-08	6e-08	1e-07
+   497	2.69451412293e-08	6e-08	1e-07
+   498	3.49193172156e-08	6e-08	1e-07
+   499	3.05579668236e-08	6e-08	1e-07
+   500	3.30860991937e-08	6e-08	1e-07
+
+Measurement: itarget
+  step	AVG(I(Vsense_t) )	FROM	TO
+     1	2.89725243796e-09	6e-08	1e-07
+     2	3.34419625325e-09	6e-08	1e-07
+     3	3.44354211812e-09	6e-08	1e-07
+     4	3.78033693238e-09	6e-08	1e-07
+     5	3.86151777221e-09	6e-08	1e-07
+     6	3.03087377418e-09	6e-08	1e-07
+     7	3.69586672377e-09	6e-08	1e-07
+     8	3.17320303367e-09	6e-08	1e-07
+     9	4.20158174919e-09	6e-08	1e-07
+    10	3.93383681185e-09	6e-08	1e-07
+    11	3.62553120858e-09	6e-08	1e-07
+    12	3.00675750964e-09	6e-08	1e-07
+    13	3.4789193748e-09	6e-08	1e-07
+    14	4.02457089876e-09	6e-08	1e-07
+    15	4.03960243034e-09	6e-08	1e-07
+    16	3.69711816717e-09	6e-08	1e-07
+    17	3.46601436441e-09	6e-08	1e-07
+    18	3.83694587214e-09	6e-08	1e-07
+    19	3.03101743704e-09	6e-08	1e-07
+    20	3.26711524501e-09	6e-08	1e-07
+    21	3.222392575e-09	6e-08	1e-07
+    22	3.92815557859e-09	6e-08	1e-07
+    23	3.1110733989e-09	6e-08	1e-07
+    24	3.94491284083e-09	6e-08	1e-07
+    25	3.27783644671e-09	6e-08	1e-07
+    26	3.5904321738e-09	6e-08	1e-07
+    27	3.63966234928e-09	6e-08	1e-07
+    28	3.13090242621e-09	6e-08	1e-07
+    29	3.67488706132e-09	6e-08	1e-07
+    30	3.32757865706e-09	6e-08	1e-07
+    31	3.32021210525e-09	6e-08	1e-07
+    32	3.35711902721e-09	6e-08	1e-07
+    33	3.06327185839e-09	6e-08	1e-07
+    34	3.75698272492e-09	6e-08	1e-07
+    35	3.7113609963e-09	6e-08	1e-07
+    36	3.30623772804e-09	6e-08	1e-07
+    37	3.58296459168e-09	6e-08	1e-07
+    38	3.68680042051e-09	6e-08	1e-07
+    39	2.7853699347e-09	6e-08	1e-07
+    40	4.24833190848e-09	6e-08	1e-07
+    41	3.31188565461e-09	6e-08	1e-07
+    42	3.61170138241e-09	6e-08	1e-07
+    43	3.46748540991e-09	6e-08	1e-07
+    44	3.56124374434e-09	6e-08	1e-07
+    45	4.02556610268e-09	6e-08	1e-07
+    46	4.43719727627e-09	6e-08	1e-07
+    47	3.54743923125e-09	6e-08	1e-07
+    48	3.39613359656e-09	6e-08	1e-07
+    49	3.86794374307e-09	6e-08	1e-07
+    50	4.48152182031e-09	6e-08	1e-07
+    51	3.99614075164e-09	6e-08	1e-07
+    52	2.96750801709e-09	6e-08	1e-07
+    53	3.33649285977e-09	6e-08	1e-07
+    54	4.07079658871e-09	6e-08	1e-07
+    55	3.35320193834e-09	6e-08	1e-07
+    56	3.71956287992e-09	6e-08	1e-07
+    57	3.71591046821e-09	6e-08	1e-07
+    58	3.62637297968e-09	6e-08	1e-07
+    59	3.90825372065e-09	6e-08	1e-07
+    60	4.4906753871e-09	6e-08	1e-07
+    61	3.4567273488e-09	6e-08	1e-07
+    62	3.5082519112e-09	6e-08	1e-07
+    63	3.64419849852e-09	6e-08	1e-07
+    64	3.70904262859e-09	6e-08	1e-07
+    65	3.74759867583e-09	6e-08	1e-07
+    66	2.87024448653e-09	6e-08	1e-07
+    67	3.52313289653e-09	6e-08	1e-07
+    68	3.79760756175e-09	6e-08	1e-07
+    69	3.67072616747e-09	6e-08	1e-07
+    70	3.77261111239e-09	6e-08	1e-07
+    71	3.65970587168e-09	6e-08	1e-07
+    72	4.04731803627e-09	6e-08	1e-07
+    73	4.03587829823e-09	6e-08	1e-07
+    74	4.3381565007e-09	6e-08	1e-07
+    75	3.11853476376e-09	6e-08	1e-07
+    76	3.1887630314e-09	6e-08	1e-07
+    77	3.74639164136e-09	6e-08	1e-07
+    78	3.54428353333e-09	6e-08	1e-07
+    79	3.58841356629e-09	6e-08	1e-07
+    80	3.71916675235e-09	6e-08	1e-07
+    81	3.55712592715e-09	6e-08	1e-07
+    82	3.79972897591e-09	6e-08	1e-07
+    83	3.26124038885e-09	6e-08	1e-07
+    84	3.4256788517e-09	6e-08	1e-07
+    85	3.68991948108e-09	6e-08	1e-07
+    86	2.83797718659e-09	6e-08	1e-07
+    87	3.73958508604e-09	6e-08	1e-07
+    88	4.01223942959e-09	6e-08	1e-07
+    89	3.27757176955e-09	6e-08	1e-07
+    90	3.96471655506e-09	6e-08	1e-07
+    91	3.72084207889e-09	6e-08	1e-07
+    92	3.94524590774e-09	6e-08	1e-07
+    93	3.18106962993e-09	6e-08	1e-07
+    94	3.68839359055e-09	6e-08	1e-07
+    95	3.85576681694e-09	6e-08	1e-07
+    96	3.99044530752e-09	6e-08	1e-07
+    97	2.92103741195e-09	6e-08	1e-07
+    98	4.01605504407e-09	6e-08	1e-07
+    99	3.19661408455e-09	6e-08	1e-07
+   100	2.74586620108e-09	6e-08	1e-07
+   101	5.57989698891e-09	6e-08	1e-07
+   102	6.52579768002e-09	6e-08	1e-07
+   103	6.44020126117e-09	6e-08	1e-07
+   104	6.95620672175e-09	6e-08	1e-07
+   105	5.25125276595e-09	6e-08	1e-07
+   106	5.75734215858e-09	6e-08	1e-07
+   107	5.37497335528e-09	6e-08	1e-07
+   108	5.41858247161e-09	6e-08	1e-07
+   109	5.94748827965e-09	6e-08	1e-07
+   110	5.19702592072e-09	6e-08	1e-07
+   111	5.93116444847e-09	6e-08	1e-07
+   112	6.14226136619e-09	6e-08	1e-07
+   113	5.80164760677e-09	6e-08	1e-07
+   114	4.97127583543e-09	6e-08	1e-07
+   115	6.45326236892e-09	6e-08	1e-07
+   116	5.84175419149e-09	6e-08	1e-07
+   117	5.71044367347e-09	6e-08	1e-07
+   118	5.78164272013e-09	6e-08	1e-07
+   119	6.1027378706e-09	6e-08	1e-07
+   120	5.53293810767e-09	6e-08	1e-07
+   121	5.53060885977e-09	6e-08	1e-07
+   122	6.62253407668e-09	6e-08	1e-07
+   123	6.13627237911e-09	6e-08	1e-07
+   124	6.28600282937e-09	6e-08	1e-07
+   125	6.27462748426e-09	6e-08	1e-07
+   126	5.0515862604e-09	6e-08	1e-07
+   127	5.50596945814e-09	6e-08	1e-07
+   128	6.30795637945e-09	6e-08	1e-07
+   129	5.05708319664e-09	6e-08	1e-07
+   130	5.14828402131e-09	6e-08	1e-07
+   131	5.35673549962e-09	6e-08	1e-07
+   132	6.01901772868e-09	6e-08	1e-07
+   133	5.7543410037e-09	6e-08	1e-07
+   134	8.51172465844e-09	6e-08	1e-07
+   135	5.87630388793e-09	6e-08	1e-07
+   136	6.21878992746e-09	6e-08	1e-07
+   137	6.03597438698e-09	6e-08	1e-07
+   138	6.26979224094e-09	6e-08	1e-07
+   139	6.09065642365e-09	6e-08	1e-07
+   140	7.29478166761e-09	6e-08	1e-07
+   141	6.42409281326e-09	6e-08	1e-07
+   142	5.44445022399e-09	6e-08	1e-07
+   143	5.73175462648e-09	6e-08	1e-07
+   144	6.26927798564e-09	6e-08	1e-07
+   145	5.14690423614e-09	6e-08	1e-07
+   146	5.60391288928e-09	6e-08	1e-07
+   147	5.70227909335e-09	6e-08	1e-07
+   148	5.27598409405e-09	6e-08	1e-07
+   149	6.48068265718e-09	6e-08	1e-07
+   150	5.03744157498e-09	6e-08	1e-07
+   151	6.69025146394e-09	6e-08	1e-07
+   152	5.80978554154e-09	6e-08	1e-07
+   153	6.50879927732e-09	6e-08	1e-07
+   154	5.89150683794e-09	6e-08	1e-07
+   155	5.76979353184e-09	6e-08	1e-07
+   156	5.50281598066e-09	6e-08	1e-07
+   157	5.78224312875e-09	6e-08	1e-07
+   158	6.26129947889e-09	6e-08	1e-07
+   159	5.83009374111e-09	6e-08	1e-07
+   160	6.56202781002e-09	6e-08	1e-07
+   161	6.27944896082e-09	6e-08	1e-07
+   162	5.57415535952e-09	6e-08	1e-07
+   163	6.01081451279e-09	6e-08	1e-07
+   164	7.3518706678e-09	6e-08	1e-07
+   165	5.77698067161e-09	6e-08	1e-07
+   166	6.19570172944e-09	6e-08	1e-07
+   167	6.29661656149e-09	6e-08	1e-07
+   168	5.42876277266e-09	6e-08	1e-07
+   169	6.78746614469e-09	6e-08	1e-07
+   170	5.98862470724e-09	6e-08	1e-07
+   171	5.47209388912e-09	6e-08	1e-07
+   172	6.71655930872e-09	6e-08	1e-07
+   173	6.25777296648e-09	6e-08	1e-07
+   174	6.44375885983e-09	6e-08	1e-07
+   175	5.41079225868e-09	6e-08	1e-07
+   176	6.01087801755e-09	6e-08	1e-07
+   177	4.79422501698e-09	6e-08	1e-07
+   178	5.05017094809e-09	6e-08	1e-07
+   179	5.2877533463e-09	6e-08	1e-07
+   180	5.71359848322e-09	6e-08	1e-07
+   181	5.54478063463e-09	6e-08	1e-07
+   182	4.71375649625e-09	6e-08	1e-07
+   183	7.75312347657e-09	6e-08	1e-07
+   184	7.76726238882e-09	6e-08	1e-07
+   185	6.14286621569e-09	6e-08	1e-07
+   186	5.49636203217e-09	6e-08	1e-07
+   187	4.93851537442e-09	6e-08	1e-07
+   188	4.70817962394e-09	6e-08	1e-07
+   189	6.58908039241e-09	6e-08	1e-07
+   190	6.2136726875e-09	6e-08	1e-07
+   191	6.3949645579e-09	6e-08	1e-07
+   192	5.82782400115e-09	6e-08	1e-07
+   193	6.30629415355e-09	6e-08	1e-07
+   194	6.95167123865e-09	6e-08	1e-07
+   195	6.61625954024e-09	6e-08	1e-07
+   196	5.00514518719e-09	6e-08	1e-07
+   197	5.57705792659e-09	6e-08	1e-07
+   198	5.29059374088e-09	6e-08	1e-07
+   199	5.2893622815e-09	6e-08	1e-07
+   200	5.83656367681e-09	6e-08	1e-07
+   201	9.21517528951e-09	6e-08	1e-07
+   202	1.00989163698e-08	6e-08	1e-07
+   203	1.12370832639e-08	6e-08	1e-07
+   204	8.69515659475e-09	6e-08	1e-07
+   205	1.05483328738e-08	6e-08	1e-07
+   206	9.26849708094e-09	6e-08	1e-07
+   207	1.00620658472e-08	6e-08	1e-07
+   208	1.24632411058e-08	6e-08	1e-07
+   209	9.19561049529e-09	6e-08	1e-07
+   210	1.14456319977e-08	6e-08	1e-07
+   211	7.61805551973e-09	6e-08	1e-07
+   212	1.02518757927e-08	6e-08	1e-07
+   213	9.88215376196e-09	6e-08	1e-07
+   214	8.87029916185e-09	6e-08	1e-07
+   215	1.01185415602e-08	6e-08	1e-07
+   216	9.98463978162e-09	6e-08	1e-07
+   217	1.03241069027e-08	6e-08	1e-07
+   218	8.37610869553e-09	6e-08	1e-07
+   219	1.09643698565e-08	6e-08	1e-07
+   220	7.78185071937e-09	6e-08	1e-07
+   221	9.06004782309e-09	6e-08	1e-07
+   222	9.62336876853e-09	6e-08	1e-07
+   223	1.02281276781e-08	6e-08	1e-07
+   224	8.9391569702e-09	6e-08	1e-07
+   225	1.00463797281e-08	6e-08	1e-07
+   226	8.86821638346e-09	6e-08	1e-07
+   227	1.07649196224e-08	6e-08	1e-07
+   228	9.73781677515e-09	6e-08	1e-07
+   229	9.38065625178e-09	6e-08	1e-07
+   230	1.01759489723e-08	6e-08	1e-07
+   231	1.13287903503e-08	6e-08	1e-07
+   232	1.05022897046e-08	6e-08	1e-07
+   233	8.39889224835e-09	6e-08	1e-07
+   234	1.04623563146e-08	6e-08	1e-07
+   235	1.05157784702e-08	6e-08	1e-07
+   236	1.1713774839e-08	6e-08	1e-07
+   237	9.55053813811e-09	6e-08	1e-07
+   238	1.30834783008e-08	6e-08	1e-07
+   239	1.04918616017e-08	6e-08	1e-07
+   240	8.42725444983e-09	6e-08	1e-07
+   241	1.00261301483e-08	6e-08	1e-07
+   242	1.14495080084e-08	6e-08	1e-07
+   243	9.74957536925e-09	6e-08	1e-07
+   244	8.76223449352e-09	6e-08	1e-07
+   245	9.8406740534e-09	6e-08	1e-07
+   246	9.73593561326e-09	6e-08	1e-07
+   247	8.80914541313e-09	6e-08	1e-07
+   248	1.15190266214e-08	6e-08	1e-07
+   249	1.00499208955e-08	6e-08	1e-07
+   250	8.88674822619e-09	6e-08	1e-07
+   251	9.23175402789e-09	6e-08	1e-07
+   252	1.07917301762e-08	6e-08	1e-07
+   253	9.98063054425e-09	6e-08	1e-07
+   254	9.94503235319e-09	6e-08	1e-07
+   255	1.01539434638e-08	6e-08	1e-07
+   256	9.10960018529e-09	6e-08	1e-07
+   257	1.1817193446e-08	6e-08	1e-07
+   258	1.01075361414e-08	6e-08	1e-07
+   259	9.40156130725e-09	6e-08	1e-07
+   260	1.23106520533e-08	6e-08	1e-07
+   261	1.07825588458e-08	6e-08	1e-07
+   262	9.51641698776e-09	6e-08	1e-07
+   263	1.07152695605e-08	6e-08	1e-07
+   264	8.85520812232e-09	6e-08	1e-07
+   265	1.14184928179e-08	6e-08	1e-07
+   266	1.22364891553e-08	6e-08	1e-07
+   267	8.83393536099e-09	6e-08	1e-07
+   268	9.84277015447e-09	6e-08	1e-07
+   269	8.03674282679e-09	6e-08	1e-07
+   270	1.25846115751e-08	6e-08	1e-07
+   271	9.87600579094e-09	6e-08	1e-07
+   272	1.01002068931e-08	6e-08	1e-07
+   273	1.00992947338e-08	6e-08	1e-07
+   274	8.8794180897e-09	6e-08	1e-07
+   275	8.83868356283e-09	6e-08	1e-07
+   276	9.2790761741e-09	6e-08	1e-07
+   277	9.78938619055e-09	6e-08	1e-07
+   278	9.87362991366e-09	6e-08	1e-07
+   279	8.78813111172e-09	6e-08	1e-07
+   280	9.73937730464e-09	6e-08	1e-07
+   281	9.96410509657e-09	6e-08	1e-07
+   282	1.09647730895e-08	6e-08	1e-07
+   283	9.93709381447e-09	6e-08	1e-07
+   284	1.02700123961e-08	6e-08	1e-07
+   285	1.07487325707e-08	6e-08	1e-07
+   286	8.8328029335e-09	6e-08	1e-07
+   287	1.03629007597e-08	6e-08	1e-07
+   288	1.03966071308e-08	6e-08	1e-07
+   289	1.00983266194e-08	6e-08	1e-07
+   290	1.07092139601e-08	6e-08	1e-07
+   291	8.57991988567e-09	6e-08	1e-07
+   292	1.23371144411e-08	6e-08	1e-07
+   293	1.02718331618e-08	6e-08	1e-07
+   294	1.13909006671e-08	6e-08	1e-07
+   295	8.87021212036e-09	6e-08	1e-07
+   296	7.76765940457e-09	6e-08	1e-07
+   297	1.09929567671e-08	6e-08	1e-07
+   298	7.31367588713e-09	6e-08	1e-07
+   299	9.8892520839e-09	6e-08	1e-07
+   300	1.01322985557e-08	6e-08	1e-07
+   301	1.76818666375e-08	6e-08	1e-07
+   302	1.46957592761e-08	6e-08	1e-07
+   303	1.91122442317e-08	6e-08	1e-07
+   304	1.67088689551e-08	6e-08	1e-07
+   305	1.73834582284e-08	6e-08	1e-07
+   306	1.52606158821e-08	6e-08	1e-07
+   307	1.74761840554e-08	6e-08	1e-07
+   308	2.42460185262e-08	6e-08	1e-07
+   309	1.35228397369e-08	6e-08	1e-07
+   310	1.52708494738e-08	6e-08	1e-07
+   311	1.81373298602e-08	6e-08	1e-07
+   312	1.61290341083e-08	6e-08	1e-07
+   313	1.56765285198e-08	6e-08	1e-07
+   314	1.4297710571e-08	6e-08	1e-07
+   315	1.32431541289e-08	6e-08	1e-07
+   316	2.12014761303e-08	6e-08	1e-07
+   317	1.57471458096e-08	6e-08	1e-07
+   318	1.62577755702e-08	6e-08	1e-07
+   319	1.88533295642e-08	6e-08	1e-07
+   320	1.8507405386e-08	6e-08	1e-07
+   321	1.90766336061e-08	6e-08	1e-07
+   322	1.77780652422e-08	6e-08	1e-07
+   323	1.63064033387e-08	6e-08	1e-07
+   324	1.55170791771e-08	6e-08	1e-07
+   325	1.357309376e-08	6e-08	1e-07
+   326	1.93069986665e-08	6e-08	1e-07
+   327	1.69287126539e-08	6e-08	1e-07
+   328	1.66173528271e-08	6e-08	1e-07
+   329	1.64780136203e-08	6e-08	1e-07
+   330	1.63824971366e-08	6e-08	1e-07
+   331	1.46760150699e-08	6e-08	1e-07
+   332	1.67164309062e-08	6e-08	1e-07
+   333	1.67430300735e-08	6e-08	1e-07
+   334	1.63672595477e-08	6e-08	1e-07
+   335	1.31477264631e-08	6e-08	1e-07
+   336	2.19339888474e-08	6e-08	1e-07
+   337	2.02093772828e-08	6e-08	1e-07
+   338	1.86206126074e-08	6e-08	1e-07
+   339	1.54906363292e-08	6e-08	1e-07
+   340	1.89805966499e-08	6e-08	1e-07
+   341	1.5031202949e-08	6e-08	1e-07
+   342	1.61390172337e-08	6e-08	1e-07
+   343	1.74068066627e-08	6e-08	1e-07
+   344	1.61543987076e-08	6e-08	1e-07
+   345	1.93338554055e-08	6e-08	1e-07
+   346	1.70078457984e-08	6e-08	1e-07
+   347	1.50207188909e-08	6e-08	1e-07
+   348	1.49512118242e-08	6e-08	1e-07
+   349	1.76875865065e-08	6e-08	1e-07
+   350	2.03136636401e-08	6e-08	1e-07
+   351	1.4488612976e-08	6e-08	1e-07
+   352	1.20890986111e-08	6e-08	1e-07
+   353	1.89448332577e-08	6e-08	1e-07
+   354	1.94351503779e-08	6e-08	1e-07
+   355	1.54849075784e-08	6e-08	1e-07
+   356	1.69692064844e-08	6e-08	1e-07
+   357	1.59211932527e-08	6e-08	1e-07
+   358	1.41447458191e-08	6e-08	1e-07
+   359	1.84400867908e-08	6e-08	1e-07
+   360	1.80835186825e-08	6e-08	1e-07
+   361	1.65743099245e-08	6e-08	1e-07
+   362	1.65755711379e-08	6e-08	1e-07
+   363	1.45378242777e-08	6e-08	1e-07
+   364	1.56554538222e-08	6e-08	1e-07
+   365	1.57062629569e-08	6e-08	1e-07
+   366	1.72912884011e-08	6e-08	1e-07
+   367	1.99564471614e-08	6e-08	1e-07
+   368	1.75403869207e-08	6e-08	1e-07
+   369	1.64120788071e-08	6e-08	1e-07
+   370	1.55129509238e-08	6e-08	1e-07
+   371	1.75546635006e-08	6e-08	1e-07
+   372	1.93206481924e-08	6e-08	1e-07
+   373	1.75424403892e-08	6e-08	1e-07
+   374	1.82084356482e-08	6e-08	1e-07
+   375	1.70552283407e-08	6e-08	1e-07
+   376	1.58942849992e-08	6e-08	1e-07
+   377	1.9303561416e-08	6e-08	1e-07
+   378	1.81934396437e-08	6e-08	1e-07
+   379	1.36969813269e-08	6e-08	1e-07
+   380	1.68671512313e-08	6e-08	1e-07
+   381	1.55153578874e-08	6e-08	1e-07
+   382	1.71150524864e-08	6e-08	1e-07
+   383	1.73025256345e-08	6e-08	1e-07
+   384	1.44571279392e-08	6e-08	1e-07
+   385	1.91592928189e-08	6e-08	1e-07
+   386	1.51178287666e-08	6e-08	1e-07
+   387	1.87457125378e-08	6e-08	1e-07
+   388	1.8410702296e-08	6e-08	1e-07
+   389	1.8773013366e-08	6e-08	1e-07
+   390	1.57367843201e-08	6e-08	1e-07
+   391	1.52046499835e-08	6e-08	1e-07
+   392	1.83287891531e-08	6e-08	1e-07
+   393	1.82687021066e-08	6e-08	1e-07
+   394	1.55497552612e-08	6e-08	1e-07
+   395	1.64112901046e-08	6e-08	1e-07
+   396	1.79178947235e-08	6e-08	1e-07
+   397	1.54207864256e-08	6e-08	1e-07
+   398	1.46270195955e-08	6e-08	1e-07
+   399	1.61390367737e-08	6e-08	1e-07
+   400	1.46547085578e-08	6e-08	1e-07
+   401	3.07468646099e-08	6e-08	1e-07
+   402	3.3781571318e-08	6e-08	1e-07
+   403	2.53096246183e-08	6e-08	1e-07
+   404	2.47257965213e-08	6e-08	1e-07
+   405	2.95140285545e-08	6e-08	1e-07
+   406	3.09943715138e-08	6e-08	1e-07
+   407	2.72714810734e-08	6e-08	1e-07
+   408	2.02571985852e-08	6e-08	1e-07
+   409	3.03024627612e-08	6e-08	1e-07
+   410	3.1387582311e-08	6e-08	1e-07
+   411	3.80380420495e-08	6e-08	1e-07
+   412	3.11706180867e-08	6e-08	1e-07
+   413	2.52502694309e-08	6e-08	1e-07
+   414	3.07536396349e-08	6e-08	1e-07
+   415	3.35122898321e-08	6e-08	1e-07
+   416	2.95609883239e-08	6e-08	1e-07
+   417	2.82931775786e-08	6e-08	1e-07
+   418	3.03727176742e-08	6e-08	1e-07
+   419	2.7954802917e-08	6e-08	1e-07
+   420	2.88179382579e-08	6e-08	1e-07
+   421	2.77161706918e-08	6e-08	1e-07
+   422	2.65155026824e-08	6e-08	1e-07
+   423	3.09316128266e-08	6e-08	1e-07
+   424	2.88202262055e-08	6e-08	1e-07
+   425	2.87879640126e-08	6e-08	1e-07
+   426	2.78779737073e-08	6e-08	1e-07
+   427	3.09584997637e-08	6e-08	1e-07
+   428	2.97447968478e-08	6e-08	1e-07
+   429	3.29719647141e-08	6e-08	1e-07
+   430	2.68733426622e-08	6e-08	1e-07
+   431	2.43281430556e-08	6e-08	1e-07
+   432	2.5834332007e-08	6e-08	1e-07
+   433	2.25339196192e-08	6e-08	1e-07
+   434	2.50558009896e-08	6e-08	1e-07
+   435	2.96102680153e-08	6e-08	1e-07
+   436	2.64372292946e-08	6e-08	1e-07
+   437	3.31874936421e-08	6e-08	1e-07
+   438	3.06600576039e-08	6e-08	1e-07
+   439	3.73111710416e-08	6e-08	1e-07
+   440	2.83851360194e-08	6e-08	1e-07
+   441	3.21759223709e-08	6e-08	1e-07
+   442	3.06074134926e-08	6e-08	1e-07
+   443	2.54933976152e-08	6e-08	1e-07
+   444	3.02307228139e-08	6e-08	1e-07
+   445	2.48351437193e-08	6e-08	1e-07
+   446	2.93755864078e-08	6e-08	1e-07
+   447	2.6767603245e-08	6e-08	1e-07
+   448	2.65278679024e-08	6e-08	1e-07
+   449	2.59822279247e-08	6e-08	1e-07
+   450	2.55742609312e-08	6e-08	1e-07
+   451	3.25026725534e-08	6e-08	1e-07
+   452	2.16865441161e-08	6e-08	1e-07
+   453	2.71820272957e-08	6e-08	1e-07
+   454	2.89513124585e-08	6e-08	1e-07
+   455	2.76985048231e-08	6e-08	1e-07
+   456	2.51315395161e-08	6e-08	1e-07
+   457	2.36280630616e-08	6e-08	1e-07
+   458	2.94019226743e-08	6e-08	1e-07
+   459	2.73470792678e-08	6e-08	1e-07
+   460	2.78713994106e-08	6e-08	1e-07
+   461	2.90823152227e-08	6e-08	1e-07
+   462	2.89358794703e-08	6e-08	1e-07
+   463	3.09494687656e-08	6e-08	1e-07
+   464	2.7523805457e-08	6e-08	1e-07
+   465	2.91778441408e-08	6e-08	1e-07
+   466	2.54907472907e-08	6e-08	1e-07
+   467	2.3334346011e-08	6e-08	1e-07
+   468	2.94735862383e-08	6e-08	1e-07
+   469	2.68816613414e-08	6e-08	1e-07
+   470	3.00026208322e-08	6e-08	1e-07
+   471	2.64788138082e-08	6e-08	1e-07
+   472	2.77797997939e-08	6e-08	1e-07
+   473	3.46595605549e-08	6e-08	1e-07
+   474	3.37080443558e-08	6e-08	1e-07
+   475	2.79940142178e-08	6e-08	1e-07
+   476	2.59770747135e-08	6e-08	1e-07
+   477	3.27680673706e-08	6e-08	1e-07
+   478	2.32424088864e-08	6e-08	1e-07
+   479	2.88257329118e-08	6e-08	1e-07
+   480	2.840613611e-08	6e-08	1e-07
+   481	2.84817414098e-08	6e-08	1e-07
+   482	3.07299039548e-08	6e-08	1e-07
+   483	2.60609152036e-08	6e-08	1e-07
+   484	2.48787337398e-08	6e-08	1e-07
+   485	2.89323729419e-08	6e-08	1e-07
+   486	3.44630350924e-08	6e-08	1e-07
+   487	2.99761708789e-08	6e-08	1e-07
+   488	2.75093547941e-08	6e-08	1e-07
+   489	2.61962949111e-08	6e-08	1e-07
+   490	2.99554372418e-08	6e-08	1e-07
+   491	2.48756109045e-08	6e-08	1e-07
+   492	2.80310228362e-08	6e-08	1e-07
+   493	3.12344106135e-08	6e-08	1e-07
+   494	2.60225547777e-08	6e-08	1e-07
+   495	2.63005119905e-08	6e-08	1e-07
+   496	2.88613435373e-08	6e-08	1e-07
+   497	3.73319721803e-08	6e-08	1e-07
+   498	3.37417986884e-08	6e-08	1e-07
+   499	2.91461965673e-08	6e-08	1e-07
+   500	3.00534921394e-08	6e-08	1e-07
